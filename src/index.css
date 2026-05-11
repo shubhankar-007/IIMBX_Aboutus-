@@ -53,6 +53,20 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
+/* Dynamic Text Hover */
+h1, h2, h3, h4, h5, h6, p, a, span, li, .logo, .text-hero, .text-h1, .text-h2, .text-body, .text-body-large, .text-caption {
+  transition: color 0.3s ease !important;
+}
+
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover, p:hover, a:hover, span:hover, li:hover, .logo:hover, .text-hero:hover, .text-h1:hover, .text-h2:hover, .text-body:hover, .text-body-large:hover, .text-caption:hover {
+  color: var(--color-marigold) !important;
+  cursor: default;
+}
+
+a:hover {
+  cursor: pointer;
+}
+
 /* Typography Scale */
 .text-hero {
   font-size: clamp(3rem, 5vw + 1rem, 5.5rem); /* 72-88px equivalent */
