@@ -1,0 +1,125 @@
+/* App specific styles */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: var(--spacing-4) 0;
+  z-index: 100;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* simple mobile nav for prototype */
+  }
+}
+
+.dotted-x-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Scroll Reveals */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Specific Grid Columns for prototype */
+.tablet-col-4 {
+  grid-column: span 4;
+}
+.tablet-col-8 {
+  grid-column: span 8;
+}
+
+@media (min-width: 1024px) {
+  .desktop-col-2 { grid-column: span 2; }
+  .desktop-col-3 { grid-column: span 3; }
+  .desktop-col-4 { grid-column: span 4; }
+  .desktop-col-5 { grid-column: span 5; }
+  .desktop-col-6 { grid-column: span 6; }
+  .desktop-col-8 { grid-column: span 8; }
+  .desktop-col-10 { grid-column: span 10; }
+  
+  .desktop-offset-1 {
+    margin-left: calc(100% / 12);
+  }
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Faculty Grid */
+.faculty-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .faculty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .faculty-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.faculty-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.faculty-image-container {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.faculty-image-placeholder {
+  text-align: center;
+  opacity: 0.5;
+  font-weight: 500;
+}
+
+.faculty-content {
+  flex: 1;
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
